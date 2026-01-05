@@ -142,6 +142,7 @@ export type ActionName =
   | "wrapSelectionInFrame"
   | "toggleLassoTool"
   | "toggleShapeSwitch"
+  | "toggleMarkdown"
   | "togglePolygon";
 
 export type PanelComponentProps = {
